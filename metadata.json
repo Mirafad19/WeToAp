@@ -1,0 +1,6 @@
+{
+  "name": "Website to App Converter",
+  "description": "Convert any website into an installable desktop and mobile app with custom app shells and PWA installation pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
